@@ -1,0 +1,254 @@
+/* Team Lead Dashboard - Simple & Clean */
+
+.tl-container {
+    min-height: 100vh;
+    background: #f8fafc;
+    font-family: 'Inter', -apple-system, sans-serif;
+}
+
+/* Header */
+.tl-header {
+    background: white;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #e2e8f0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.tl-header h1 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 0;
+}
+
+.tl-header-left {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.tl-team-badge {
+    background: #8b5cf6;
+    color: white;
+    padding: 0.35rem 0.85rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.tl-logout {
+    background: none;
+    border: 1px solid #e2e8f0;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    cursor: pointer;
+    color: #64748b;
+    transition: all 0.2s;
+}
+
+.tl-logout:hover {
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+/* Main */
+.tl-main {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.tl-title-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.tl-title-row h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 0;
+}
+
+.tl-select {
+    padding: 0.5rem 1rem;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    background: white;
+    cursor: pointer;
+}
+
+.tl-select:focus {
+    outline: none;
+    border-color: #8b5cf6;
+}
+
+/* Loading & Empty */
+.tl-loading,
+.tl-empty {
+    text-align: center;
+    padding: 4rem 2rem;
+    color: #64748b;
+}
+
+.tl-empty p {
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+}
+
+.tl-empty small {
+    color: #94a3b8;
+}
+
+/* Error */
+.tl-error {
+    text-align: center;
+    padding: 4rem 2rem;
+}
+
+.tl-error h2 {
+    color: #ef4444;
+    margin-bottom: 0.5rem;
+}
+
+.tl-error button {
+    margin-top: 1rem;
+    padding: 0.5rem 1.5rem;
+    background: #1e293b;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Tasks */
+.tl-tasks {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.tl-task {
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 1.25rem;
+    transition: box-shadow 0.2s;
+}
+
+.tl-task:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.tl-task-mandatory {
+    border-left: 4px solid #ef4444;
+}
+
+.tl-task-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.tl-task-badges {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.tl-badge {
+    padding: 0.25rem 0.6rem;
+    border-radius: 4px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.tl-badge-mandatory {
+    background: #fef2f2;
+    color: #ef4444;
+}
+
+.tl-task-round {
+    font-size: 0.8rem;
+    color: #64748b;
+    font-weight: 500;
+}
+
+.tl-task-body {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+}
+
+@media (max-width: 600px) {
+    .tl-task-body {
+        grid-template-columns: 1fr;
+    }
+}
+
+.tl-task-section label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 0.4rem;
+}
+
+.tl-task-section p {
+    font-size: 0.95rem;
+    color: #334155;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.tl-task-remark {
+    margin-top: 1rem;
+    padding: 1rem;
+    background: #f8fafc;
+    border-radius: 8px;
+    border-left: 3px solid #8b5cf6;
+}
+
+.tl-task-remark label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #8b5cf6;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 0.4rem;
+}
+
+.tl-task-remark p {
+    font-size: 0.9rem;
+    color: #475569;
+    font-style: italic;
+    margin: 0;
+}
+
+/* Footer */
+.tl-footer {
+    margin-top: 2rem;
+    text-align: center;
+    padding: 1.5rem;
+    background: #f1f5f9;
+    border-radius: 8px;
+}
+
+.tl-footer p {
+    color: #64748b;
+    font-size: 0.9rem;
+    margin: 0;
+}
